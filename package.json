@@ -33,7 +33,7 @@
   "homepage": "https://github.com/Flexi444/Flexi",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Flexi444/Flexi.git"
+    "url":""git+https://github.com/Flexi444/libsignal-node.git""
   },
   "license": "MIT",
   "author": {
